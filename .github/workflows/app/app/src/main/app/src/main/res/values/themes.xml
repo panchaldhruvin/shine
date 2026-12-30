@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ShineLauncher" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#1E88E5</item>
+        <item name="android:windowBackground">#0B0F17</item>
+    </style>
+</resources>
